@@ -85,9 +85,14 @@ Dictionary attack results
 
 <img width="468" height="350" alt="image" src="https://github.com/user-attachments/assets/db4715d9-b30b-4b49-97ff-1ec8d4639865" />
 
+
 The results show that the passwords for Christ Selfridge and Guest1 were easily cracked within 11s. There is No surprised there, as these passwords lacked complexity and were among the most commonly used passwords at some point.
 
+
 Brute-force attack outcomes
+
+
+
 
 <img width="984" height="737" alt="image" src="https://github.com/user-attachments/assets/951797df-2fbe-4e0e-b903-ee901b13e4f5" />
 
@@ -100,22 +105,33 @@ The recommended access control measures were implemented using Windows Local Sec
 
 <img width="468" height="389" alt="image" src="https://github.com/user-attachments/assets/7338c771-e272-450d-9f04-65dd6d90e24d" />
 
+
 <img width="468" height="333" alt="image" src="https://github.com/user-attachments/assets/8b67322f-f74c-4aaa-9064-a25591e8c557" />
 
+
 <img width="468" height="332" alt="image" src="https://github.com/user-attachments/assets/658ea5dd-cf01-484b-b80c-43121157fe12" />
+
 
 i.     Enforce password history
 Change for 4 passwords remembered 
 
+
+
 <img width="468" height="326" alt="image" src="https://github.com/user-attachments/assets/e1655c6a-063d-4ea4-a853-aa2f808c9e43" />
 
+
 ii.	Maximum password age 
-1.	Change for 30 days 
+1.	Change for 30 days
+
+   
 
 <img width="468" height="64" alt="image" src="https://github.com/user-attachments/assets/d9e91a9e-25a2-45da-9d7c-b4bd9656f4d4" />
 
 
+
+
 iv.	Minimum password length
+
 
 <img width="468" height="331" alt="image" src="https://github.com/user-attachments/assets/61fae5b5-9d5b-4020-8e18-fdc1e540bba2" />
 
@@ -149,30 +165,45 @@ This scenario simulates a small corporate network where a security analyst is ta
 
 Network traffic associated with a specific host was isolated to analyze communication behavior and identify inbound and outbound connections.
 
+
+
 <img width="1330" height="700" alt="image" src="https://github.com/user-attachments/assets/2ce339a0-ce81-41ad-9153-6a6e65755d9f" />
+
 
 
 IP traffic originating from the selected host was filtered to examine outbound communications and protocol usage.
 
+
+
 <img width="1330" height="700" alt="image" src="https://github.com/user-attachments/assets/5a3d2aeb-5588-42d6-a28f-73b308e7a5e7" />
+
 
 
 IP traffic destined for the selected host was isolated to analyze inbound connections and potential exposure.
 
+
+
 <img width="1328" height="773" alt="image" src="https://github.com/user-attachments/assets/054a02ba-99a7-4bcb-ad3c-5e93ba68dcd4" />
+
 
 
 HTTP traffic on destination port 80 was filtered to identify unencrypted web communications and potential exposure of sensitive data.
 
+
+
 <img width="1018" height="724" alt="image" src="https://github.com/user-attachments/assets/6cdc85cc-ef9b-4666-82dd-2fb61943c372" />
 
 
-APackets associated with a specific Ethernet MAC address were filtered to trace device-level network activity.
+
+A Packets associated with a specific Ethernet MAC address were filtered to trace device-level network activity.
+
 
 <img width="1247" height="653" alt="image" src="https://github.com/user-attachments/assets/4eb75fdf-4b13-4068-a7e3-c3aa43c00fd0" />
 
 
+
 TCP packets containing the keyword "password" were identified to demonstrate the risks associated with transmitting sensitive information over unencrypted channels.
+
 
 <img width="1363" height="825" alt="image" src="https://github.com/user-attachments/assets/7e459e2f-c53b-4be6-8f43-bc4ac457feb9" />
 
